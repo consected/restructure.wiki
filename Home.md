@@ -1,5 +1,3 @@
-# Documentation
-
 ## Wiki
 
 In the contents navigation you'll find documents that provide background information related to the platform. These documents may be useful when deploying an application, documenting its use and working with IT and Security teams wanting to understand the platform.
