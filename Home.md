@@ -14,6 +14,8 @@ Documentation also appears within the app. The docs library has been structured 
 - [Login Info](https://github.com/consected/restructure/tree/develop/docs/guest_reference/main)
 - [General User Documents](https://github.com/consected/restructure/tree/develop/docs/user_reference/main)
 
+NOTE: some links within the documents are directly to user and admin pages within the app, which won't function outside the app. These links typically open in a new browser tab, although this may not be obvious within Github or other source viewers.
+
 ## App Specific User Documents
 
 - [Zeus App Documents](https://github.com/consected/restructure/tree/develop/docs/app_reference/zeus/0_introduction.md)
